@@ -1,4 +1,5 @@
 import math
+import pyscript
 #Constants
 ratioOfSpecificHeats = 1.4 # 𝛾 (gamma) 1.4 ish for air
 specificGasConstant = 287 #J/kg*K for air
